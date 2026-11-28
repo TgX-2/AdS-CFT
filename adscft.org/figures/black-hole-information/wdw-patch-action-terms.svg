@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" role="img" aria-labelledby="title-wdw-patch-action-terms">
+<title id="title-wdw-patch-action-terms">wdw patch action terms</title>
+<defs>
+<marker id="arrow-wdw-patch-action-terms" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker>
+<marker id="arrow-blue-wdw-patch-action-terms" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/></marker>
+<style>
+.label{font-family:Georgia,'Times New Roman',serif;font-size:18px;fill:#202020}
+.small{font-family:Georgia,'Times New Roman',serif;font-size:15px;fill:#303030}
+.tiny{font-family:Georgia,'Times New Roman',serif;font-size:13px;fill:#404040}
+.title{font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:600;fill:#111}
+.panel{fill:#fbfbfb;stroke:#333;stroke-width:1.6}
+.thin{fill:none;stroke:#333;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.thick{fill:none;stroke:#333;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.gray{fill:none;stroke:#777;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.dash{fill:none;stroke:#777;stroke-width:1.5;stroke-dasharray:6 5;stroke-linecap:round}
+.blue{fill:none;stroke:#355c7d;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.bluefill{fill:#eaf1f7;stroke:#355c7d;stroke-width:1.6}
+.grayfill{fill:#f1f1f1;stroke:#444;stroke-width:1.4}
+.light{fill:#f7f7f7;stroke:#666;stroke-width:1.2}
+</style></defs>
+<rect x="18" y="18" width="684" height="462" rx="12" class="panel"/>
+<text x="360" y="50" class="title" text-anchor="middle">action bookkeeping on a WDW patch</text>
+<path d="M180,86 L360,430 L540,86 Z" fill="#fafafa" stroke="#333" stroke-width="1.6"/>
+<path d="M185,110 C238,152 236,285 185,386" class="thin"/>
+<path d="M535,110 C482,152 484,285 535,386" class="thin"/>
+<polygon points="360,92 210,240 360,420 510,240" fill="#eaf1f7" stroke="#355c7d" stroke-width="2"/>
+<circle cx="360" cy="92" r="5" fill="#333"/><circle cx="360" cy="420" r="5" fill="#333"/>
+<circle cx="210" cy="240" r="5" fill="#333"/><circle cx="510" cy="240" r="5" fill="#333"/>
+<text x="360" y="229" class="small" text-anchor="middle">bulk term</text>
+<text x="360" y="250" class="small" text-anchor="middle">integral of R - 2 Lambda</text>
+<text x="175" y="245" class="small" text-anchor="end">joint</text>
+<text x="525" y="245" class="small">joint</text>
+<text x="360" y="78" class="small" text-anchor="middle">null joint</text>
+<text x="360" y="450" class="small" text-anchor="middle">null joint</text>
+<path d="M278,157 L240,133" class="thin" marker-end="url(#arrow-wdw-patch-action-terms)"/>
+<text x="222" y="128" class="small" text-anchor="end">null boundary</text>
+<path d="M442,157 L482,133" class="thin" marker-end="url(#arrow-wdw-patch-action-terms)"/>
+<text x="500" y="128" class="small">null boundary</text>
+<line x1="132" y1="88" x2="132" y2="386" class="dash"/>
+<line x1="588" y1="88" x2="588" y2="386" class="dash"/>
+<text x="120" y="88" class="tiny" text-anchor="end">cutoff</text>
+<text x="600" y="88" class="tiny">cutoff</text>
+<rect x="74" y="405" width="128" height="38" rx="7" class="light"/>
+<text x="138" y="429" class="small" text-anchor="middle">counterterms</text>
+<rect x="518" y="405" width="120" height="38" rx="7" class="light"/>
+<text x="578" y="429" class="small" text-anchor="middle">joints</text>
+</svg>

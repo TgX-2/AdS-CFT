@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+<title id="title">Conformal cylinder of global AdS</title>
+<desc id="desc">A black and gray Penrose-strip style diagram showing the timelike AdS boundary, radial null rays, reflections from the boundary, and the global time coordinate.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#333"/>
+  </marker>
+  <style>
+    .axis{stroke:#333;stroke-width:1.4;fill:none;marker-end:url(#arrow)}
+    .bdy{stroke:#111;stroke-width:2.1;fill:none}
+    .thin{stroke:#999;stroke-width:0.9;fill:none}
+    .ray{stroke:#222;stroke-width:1.7;fill:none;marker-end:url(#arrow)}
+    .txt{font-family:Arial, Helvetica, sans-serif;font-size:18px;fill:#222}
+    .small{font-family:Arial, Helvetica, sans-serif;font-size:15px;fill:#222}
+    .box{fill:white;stroke:none;opacity:.92}
+  </style>
+</defs>
+<rect width="720" height="560" fill="white"/>
+
+<!-- geometry coordinates: left=180 right=540 center=360 top=70 bottom=470 -->
+<path class="bdy" d="M180 70 L180 470"/>
+<path class="bdy" d="M540 70 L540 470"/>
+<path class="axis" d="M360 490 L360 42"/>
+<path class="axis" d="M140 470 L590 470"/>
+
+<text class="txt" x="371" y="48">τ</text>
+<text class="txt" x="596" y="477">ρ</text>
+<text class="small" x="153" y="502">−π/2</text>
+<text class="small" x="524" y="502">π/2</text>
+<text class="small" x="353" y="502">0</text>
+
+<g class="thin">
+  <path d="M180 410 L540 410"/>
+  <path d="M180 350 L540 350"/>
+  <path d="M180 290 L540 290"/>
+  <path d="M180 230 L540 230"/>
+  <path d="M180 170 L540 170"/>
+</g>
+
+<path class="ray" d="M360 420 L540 260"/>
+<path class="ray" d="M360 420 L180 260"/>
+<path class="ray" d="M540 260 L360 100"/>
+<path class="ray" d="M180 260 L360 100"/>
+
+<rect class="box" x="411" y="326" width="118" height="22"/>
+<text class="small" x="416" y="343">radial null ray</text>
+<rect class="box" x="202" y="326" width="104" height="22"/>
+<text class="small" x="207" y="343">Δτ = π/2</text>
+<rect class="box" x="380" y="160" width="196" height="22"/>
+<text class="small" x="385" y="177">reflection requires boundary data</text>
+<rect class="box" x="403" y="153" width="160" height="22"/>
+<text class="small" x="408" y="112"></text>
+
+<text class="small" transform="translate(144 345) rotate(-90)">conformal boundary</text>
+<text class="small" transform="translate(575 210) rotate(90)">conformal boundary</text>
+<rect class="box" x="405" y="143" width="160" height="24"/>
+<text class="small" x="410" y="160">constant τ slices</text>
+
+<path d="M563 420 C580 420 580 260 563 260" stroke="#777" stroke-width="1.2" fill="none"/>
+<path d="M562 420 L570 414 M562 420 L570 426" stroke="#777" stroke-width="1.2"/>
+<path d="M562 260 L570 254 M562 260 L570 266" stroke="#777" stroke-width="1.2"/>
+<rect class="box" x="584" y="326" width="154" height="44"/>
+<text class="small" x="588" y="343">finite coordinate</text>
+<text class="small" x="588" y="361">time to boundary</text>
+
+<rect class="box" x="205" y="438" width="314" height="24"/>
+<text class="small" x="211" y="456">conformal metric: −dτ² + dρ² + sin²ρ dΩ²</text>
+
+<path d="M180 520 C250 540 470 540 540 520" stroke="#777" stroke-width="1.2" fill="none"/>
+<path d="M180 520 L190 517 M180 520 L187 527" stroke="#777" stroke-width="1.2"/>
+<path d="M540 520 L530 517 M540 520 L533 527" stroke="#777" stroke-width="1.2"/>
+<text class="small" x="280" y="550">one global spatial slice</text>
+</svg>

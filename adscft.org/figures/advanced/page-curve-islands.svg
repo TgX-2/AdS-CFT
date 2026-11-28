@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" role="img" aria-labelledby="title desc">
+  <title id="title">Page curve, islands, and replica wormholes</title>
+  <desc id="desc">A three-panel black-and-gray textbook diagram. The first panel shows the Page curve as the lower envelope of no-island and island entropy saddles. The second panel shows an evaporating black hole coupled to a bath, with radiation region R and island I. The third panel shows disconnected and connected replica saddles.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker>
+    <style>
+      .panel{fill:#fbfbfb;stroke:#b8b8b8;stroke-width:1.2;}
+      .axis{stroke:#333;stroke-width:1.6;fill:none;marker-end:url(#arrow);stroke-linecap:round;}
+      .main{stroke:#111;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+      .sub{stroke:#686868;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+      .dash{stroke:#686868;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:8 7;}
+      .dot{stroke:#999;stroke-width:1.5;fill:none;stroke-dasharray:4 6;}
+      .thin{stroke:#777;stroke-width:1.4;fill:none;}
+      .region{fill:#ededed;stroke:#4e4e4e;stroke-width:1.8;}
+      .island{fill:#e5e5e5;stroke:#222;stroke-width:2;}
+      .horizon{fill:#f0f0f0;stroke:#222;stroke-width:2;}
+      .worm{fill:#f5f5f5;stroke:#555;stroke-width:2;}
+      .label{font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:700;fill:#222;text-anchor:middle;}
+      .small{font-family:Arial, Helvetica, sans-serif;font-size:16px;fill:#555;text-anchor:middle;}
+      .tiny{font-family:Arial, Helvetica, sans-serif;font-size:14px;fill:#666;text-anchor:middle;}
+      .math{font-family:Arial, Helvetica, sans-serif;font-style:normal;fill:#222;text-anchor:middle;}
+    </style>
+  </defs>
+  <rect width="1500" height="460" fill="#fff"/>
+  <rect class="panel" x="25" y="25" width="455" height="405" rx="8"/>
+  <rect class="panel" x="525" y="25" width="455" height="405" rx="8"/>
+  <rect class="panel" x="1025" y="25" width="455" height="405" rx="8"/>
+
+  <text class="label" x="252" y="68">Page curve</text>
+  <line class="axis" x1="86" y1="342" x2="420" y2="342"/>
+  <line class="axis" x1="86" y1="342" x2="86" y2="92"/>
+  <text class="math" x="435" y="348" font-size="18">t</text>
+  <text class="math" x="72" y="98" font-size="18">S_rad</text>
+  <path class="dash" d="M86,332 C145,265 220,190 345,110"/>
+  <text class="tiny" x="355" y="120">no-island</text><text class="tiny" x="355" y="139">Hawking</text>
+  <path class="sub" d="M86,105 C145,155 215,230 345,332"/>
+  <text class="math" x="330" y="278" font-size="15">S_BH(t)</text>
+  <path class="main" d="M86,332 C130,282 180,220 236,198 C270,188 304,237 345,332"/>
+  <line class="dot" x1="236" y1="198" x2="236" y2="342"/>
+  <circle cx="236" cy="198" r="5" fill="#111"/>
+  <text class="tiny" x="236" y="366">t_Page</text>
+  <text class="tiny" x="173" y="221">no island</text>
+  <text class="tiny" x="333" y="316">island</text>
+  <text class="math" x="245" y="392" font-size="17">S(R) = min{ S_no, S_isl }</text>
+
+  <text class="label" x="752" y="68">Radiation island</text>
+  <path class="sub" d="M580,375 C545,255 550,150 600,70"/>
+  <path class="sub" d="M845,375 C890,255 885,150 835,70"/>
+  <text class="tiny" x="575" y="220" transform="rotate(-90 575 220)">AdS region</text>
+  <circle class="horizon" cx="715" cy="225" r="88"/>
+  <ellipse class="island" cx="715" cy="225" rx="54" ry="85"/>
+  <text class="math" x="716" y="221" font-size="20">BH</text>
+  <ellipse cx="682" cy="225" rx="50" ry="36" fill="none" stroke="#111" stroke-width="2"/>
+  <text class="math" x="682" y="232" font-size="22">I</text>
+  <circle cx="766" cy="225" r="7" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text class="math" x="800" y="217" font-size="16">QES</text>
+  <rect class="region" x="920" y="130" width="140" height="190" rx="6"/>
+  <text class="math" x="990" y="180" font-size="22">R</text>
+  <text class="small" x="990" y="245">bath</text><text class="small" x="990" y="268">radiation</text>
+  <path class="sub" marker-end="url(#arrow)" d="M790,185 C850,185 875,185 918,185"/>
+  <path class="sub" marker-end="url(#arrow)" d="M790,225 C850,225 875,225 918,225"/>
+  <path class="sub" marker-end="url(#arrow)" d="M790,265 C850,265 875,265 918,265"/>
+  <path class="dot" d="M645,155 C730,88 895,105 1045,158"/>
+  <path class="dot" d="M645,300 C730,365 895,350 1045,302"/>
+  <text class="math" x="810" y="386" font-size="16">S_bulk(R union I)</text>
+  <text class="tiny" x="810" y="414">after the Page time: I is in the entanglement wedge of R</text>
+
+  <text class="label" x="1252" y="68">Replica saddles</text>
+  <text class="small" x="1168" y="105">early</text>
+  <ellipse class="worm" cx="1105" cy="160" rx="32" ry="64"/>
+  <ellipse class="worm" cx="1175" cy="160" rx="32" ry="64"/>
+  <ellipse class="worm" cx="1245" cy="160" rx="32" ry="64"/>
+  <text class="tiny" x="1175" y="255">disconnected</text><text class="tiny" x="1175" y="275">no island</text>
+  <line class="sub" x1="1290" y1="160" x2="1360" y2="160" marker-end="url(#arrow)"/>
+  <text class="small" x="1390" y="105">late</text>
+  <ellipse class="worm" cx="1360" cy="160" rx="46" ry="64"/>
+  <ellipse class="worm" cx="1435" cy="160" rx="46" ry="64"/>
+  <circle cx="1398" cy="160" r="43" fill="#e2e2e2" stroke="#444" stroke-width="2"/>
+  <text class="tiny" x="1398" y="255">replica</text><text class="tiny" x="1398" y="275">wormhole</text>
+  <line class="thin" x1="1085" y1="315" x2="1445" y2="315"/>
+  <text class="math" x="1265" y="360" font-size="17">island rule = QES from n to 1</text>
+  <text class="tiny" x="1265" y="400">fine-grained entropy receives additional gravitational saddles</text>
+</svg>

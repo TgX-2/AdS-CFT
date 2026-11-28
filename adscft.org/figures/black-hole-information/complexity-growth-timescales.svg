@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="454" viewBox="0 0 800 454" role="img" aria-labelledby="title-complexity-growth-timescales">
+<title id="title-complexity-growth-timescales">complexity growth timescales</title>
+<defs>
+  <marker id="arrow-complexity-growth-timescales" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#333"/>
+  </marker>
+  <marker id="arrow-blue-complexity-growth-timescales" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/>
+  </marker>
+  <style>
+    .label { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; fill: #202020; }
+    .small { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; fill: #303030; }
+    .tiny { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; fill: #404040; }
+    .math { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #202020; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 600; fill: #111; }
+    .panel { fill: #fbfbfb; stroke: #333; stroke-width: 1.6; }
+    .thin { fill: none; stroke: #333; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .thick { fill: none; stroke: #333; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .gray { fill: none; stroke: #777; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #777; stroke-width: 1.5; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .blue { fill: none; stroke: #355c7d; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bluefill { fill: #eaf1f7; stroke: #355c7d; stroke-width: 1.6; }
+    .grayfill { fill: #f1f1f1; stroke: #444; stroke-width: 1.4; }
+    .light { fill: #f7f7f7; stroke: #666; stroke-width: 1.2; }
+  </style>
+  
+</defs>
+
+<rect x="20" y="18" width="760" height="420" rx="12" class="panel"/>
+<text x="400" y="48" class="title" text-anchor="middle">entropy equilibrates quickly; complexity keeps growing</text>
+<line x1="80" y1="360" x2="735" y2="360" class="thick" marker-end="url(#arrow-complexity-growth-timescales)"/>
+<line x1="80" y1="360" x2="80" y2="78" class="thick" marker-end="url(#arrow-complexity-growth-timescales)"/>
+<text x="742" y="365" class="small">time</text>
+<text x="54" y="86" class="small" transform="rotate(-90 54 86)">size</text>
+<polyline points="80,320 120,255 160,222 210,210 720,210" class="gray"/>
+<polyline points="80,340 130,333 210,310 330,250 500,160 650,80 720,80" class="blue"/>
+<text x="520" y="199" class="small">entropy / simple probes</text>
+<text x="520" y="70" class="small" fill="#355c7d">complexity</text>
+<line x1="185" y1="360" x2="185" y2="90" class="dash"/>
+<line x1="342" y1="360" x2="342" y2="90" class="dash"/>
+<line x1="650" y1="360" x2="650" y2="90" class="dash"/>
+<text x="185" y="386" class="tiny" text-anchor="middle">t_* ~ beta log S</text>
+<text x="342" y="386" class="tiny" text-anchor="middle">thermal scales</text>
+<text x="650" y="386" class="tiny" text-anchor="middle">t_comp ~ exp(S)</text>
+<text x="708" y="115" class="tiny" text-anchor="middle">max complexity</text>
+<text x="708" y="132" class="tiny" text-anchor="middle">~ exp(S)</text>
+<path d="M680,340 C700,300 716,250 730,190" class="dash"/>
+<text x="646" y="330" class="tiny" text-anchor="end">recurrence</text>
+<text x="646" y="347" class="tiny" text-anchor="end">~ exp(exp(S))</text>
+
+</svg>

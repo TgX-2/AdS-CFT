@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">M5-branes and the AdS7/CFT6 correspondence</title>
+  <desc id="desc">A diagram relating N coincident M5-branes, M-theory on AdS7 times S4, the six-dimensional (2,0) A_{N-1} SCFT, N cubed central data, surface operators, and compactifications to 5d SYM, 4d N=4 SYM, and class S theories.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#555"/>
+    </marker>
+    <style><![CDATA[
+      .frame { fill: #fafafa; stroke: #dddddd; stroke-width: 2; }
+      .box { fill: #f6f6f6; stroke: #444444; stroke-width: 2.5; }
+      .softbox { fill: #fbfbfb; stroke: #666666; stroke-width: 2; }
+      .arrow { stroke: #555555; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #888888; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+      .rule { stroke: #dddddd; stroke-width: 1.4; }
+      .title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 25px; font-weight: 650; fill: #111111; }
+      .head { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 22px; font-weight: 650; fill: #111111; }
+      .line { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 20px; fill: #222222; }
+      .small { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 18px; fill: #222222; }
+      .label { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; fill: #555555; }
+      .note { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 17px; fill: #555555; }
+    ]]></style>
+  </defs>
+
+  <rect class="frame" x="45" y="35" width="1110" height="610" rx="18"/>
+
+  <text x="600" y="75" text-anchor="middle" class="title">M5-branes and AdS7/CFT6</text>
+
+  <rect class="box" x="85" y="120" width="310" height="132" rx="8"/>
+  <text x="240" y="155" text-anchor="middle" class="head">N coincident M5-branes</text>
+  <text x="240" y="188" text-anchor="middle" class="line">worldvolume R^(1,5)</text>
+  <text x="240" y="220" text-anchor="middle" class="line">transverse R^5</text>
+
+  <rect class="box" x="450" y="120" width="300" height="132" rx="8"/>
+  <text x="600" y="155" text-anchor="middle" class="head">Near-horizon geometry</text>
+  <text x="600" y="188" text-anchor="middle" class="line">M-theory on AdS7 x S4</text>
+  <text x="600" y="220" text-anchor="middle" class="line">N units of F4 flux</text>
+
+  <rect class="box" x="805" y="120" width="310" height="132" rx="8"/>
+  <text x="960" y="155" text-anchor="middle" class="head">(2,0) SCFT6</text>
+  <text x="960" y="188" text-anchor="middle" class="line">type A_{N-1}</text>
+  <text x="960" y="220" text-anchor="middle" class="line">OSp(8*|4)</text>
+
+  <path class="arrow" d="M 397 186 L 444 186"/>
+  <text x="422" y="171" text-anchor="middle" class="label">decoupling</text>
+  <path class="arrow" d="M 752 186 L 799 186"/>
+  <text x="777" y="171" text-anchor="middle" class="label">holography</text>
+
+  <rect class="softbox" x="85" y="310" width="310" height="116" rx="8"/>
+  <text x="240" y="342" text-anchor="middle" class="head">Radii and flux</text>
+  <text x="240" y="375" text-anchor="middle" class="small">L_AdS = 2 L_S4</text>
+  <text x="240" y="404" text-anchor="middle" class="small">L_AdS^3 = 8π N lp^3</text>
+
+  <rect class="softbox" x="450" y="310" width="300" height="116" rx="8"/>
+  <text x="600" y="342" text-anchor="middle" class="head">Central data</text>
+  <text x="600" y="375" text-anchor="middle" class="small">L^5 / G7 ~ N^3</text>
+  <text x="600" y="404" text-anchor="middle" class="small">s ~ N^3 T^5</text>
+
+  <rect class="softbox" x="805" y="310" width="310" height="116" rx="8"/>
+  <text x="960" y="342" text-anchor="middle" class="head">Natural probes</text>
+  <text x="960" y="375" text-anchor="middle" class="small">M2 boundary surface Σ</text>
+  <text x="960" y="404" text-anchor="middle" class="small">self-dual strings</text>
+
+  <path class="dash" d="M 240 253 L 240 308"/>
+  <path class="dash" d="M 600 253 L 600 308"/>
+  <path class="dash" d="M 960 253 L 960 308"/>
+
+  <line class="rule" x1="95" y1="463" x2="1105" y2="463"/>
+  <text x="600" y="486" text-anchor="middle" class="note">compactifications of the six-dimensional parent theory</text>
+
+  <rect class="softbox" x="105" y="518" width="270" height="92" rx="8"/>
+  <text x="240" y="549" text-anchor="middle" class="head">on S1</text>
+  <text x="240" y="579" text-anchor="middle" class="small">5d max SYM</text>
+  <text x="240" y="603" text-anchor="middle" class="small">g5^2 ~ R6</text>
+
+  <rect class="softbox" x="465" y="518" width="270" height="92" rx="8"/>
+  <text x="600" y="549" text-anchor="middle" class="head">on T2</text>
+  <text x="600" y="579" text-anchor="middle" class="small">4d N=4 SYM</text>
+  <text x="600" y="603" text-anchor="middle" class="small">SL(2,Z) S-duality</text>
+
+  <rect class="softbox" x="825" y="518" width="270" height="92" rx="8"/>
+  <text x="960" y="549" text-anchor="middle" class="head">on C</text>
+  <text x="960" y="579" text-anchor="middle" class="small">class S</text>
+  <text x="960" y="603" text-anchor="middle" class="small">4d N=2 theories</text>
+
+  <text x="600" y="638" text-anchor="middle" class="label">No ordinary 6d Yang-Mills Lagrangian · large-N gravity controlled by L / lp ~ N^(1/3)</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">Probe brane ending on a defect or flavor sector</title>
+<desc id="desc">A black and gray holographic diagram showing an ambient AdS bulk, the boundary CFT, a defect or flavor support on the boundary, and a probe brane with AdS worldvolume extending into the bulk.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker>
+  <style>
+    .bulk{stroke:#444;stroke-width:1.7;fill:none}
+    .bdy{stroke:#111;stroke-width:2.2;fill:none}
+    .brane{stroke:#111;stroke-width:3;fill:none}
+    .thin{stroke:#888;stroke-width:1;fill:none}
+    .arrow{stroke:#333;stroke-width:1.4;fill:none;marker-end:url(#arrow)}
+    .txt{font-family:Arial, Helvetica, sans-serif;font-size:18px;fill:#222}
+    .small{font-family:Arial, Helvetica, sans-serif;font-size:15px;fill:#222}
+    .box{fill:white;opacity:.94}
+  </style>
+</defs>
+<rect width="760" height="520" fill="white"/>
+
+<path class="bdy" d="M90 95 L670 95"/>
+<path class="bulk" d="M90 95 C145 240 235 395 380 435 C525 395 615 240 670 95"/>
+<text class="txt" x="500" y="70">boundary CFT<tspan baseline-shift="sub" font-size="12">d</tspan></text>
+<rect class="box" x="102" y="334" width="166" height="25"/>
+<text class="small" x="110" y="352">ambient AdS<tspan baseline-shift="sub" font-size="11">d+1</tspan></text>
+
+<path class="brane" d="M295 95 L465 95"/>
+<rect class="box" x="255" y="42" width="258" height="25"/>
+<text class="small" x="262" y="60">defect / flavor support</text>
+<rect class="box" x="302" y="112" width="160" height="23"/>
+<text class="small" x="308" y="129">R<tspan baseline-shift="super" font-size="11">1,p−1</tspan> or S<tspan baseline-shift="super" font-size="11">p−1</tspan></text>
+
+<path class="brane" d="M295 95 C315 200 340 338 380 405 C420 338 445 200 465 95"/>
+<rect class="box" x="468" y="250" width="112" height="24"/>
+<text class="small" x="474" y="267">probe brane</text>
+<rect class="box" x="460" y="280" width="198" height="24"/>
+<text class="small" x="466" y="297">AdS<tspan baseline-shift="sub" font-size="11">p+1</tspan> × M</text>
+
+<path class="arrow" d="M387 255 L455 220"/>
+<rect class="box" x="468" y="194" width="190" height="23"/>
+<text class="small" x="474" y="211">worldvolume fields</text>
+<rect class="box" x="470" y="218" width="210" height="23"/>
+<text class="small" x="476" y="235">Ô, J<tspan baseline-shift="super" font-size="11">μ</tspan><tspan baseline-shift="sub" font-size="11">flavor</tspan></text>
+
+<path class="thin" d="M90 143 C145 160 225 160 295 143"/>
+<path class="thin" d="M295 143 C345 158 415 158 465 143"/>
+<text class="small" x="125" y="182">ambient O(N²)</text>
+<text class="small" x="315" y="182">probe O(NN<tspan baseline-shift="sub" font-size="11">f</tspan>)</text>
+
+<path class="arrow" d="M170 62 L330 91"/>
+<text class="small" x="138" y="55">source</text>
+<path class="arrow" d="M430 91 L590 62"/>
+<text class="small" x="594" y="58">one-point data</text>
+</svg>

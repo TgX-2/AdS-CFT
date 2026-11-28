@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="426" viewBox="0 0 820 426" role="img" aria-labelledby="title-complexity-volume-action">
+<title id="title-complexity-volume-action">complexity volume action</title>
+<defs>
+  <marker id="arrow-complexity-volume-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#333"/>
+  </marker>
+  <marker id="arrow-blue-complexity-volume-action" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/>
+  </marker>
+  <style>
+    .label { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; fill: #202020; }
+    .small { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; fill: #303030; }
+    .tiny { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; fill: #404040; }
+    .math { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #202020; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 600; fill: #111; }
+    .panel { fill: #fbfbfb; stroke: #333; stroke-width: 1.6; }
+    .thin { fill: none; stroke: #333; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .thick { fill: none; stroke: #333; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .gray { fill: none; stroke: #777; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #777; stroke-width: 1.5; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .blue { fill: none; stroke: #355c7d; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bluefill { fill: #eaf1f7; stroke: #355c7d; stroke-width: 1.6; }
+    .grayfill { fill: #f1f1f1; stroke: #444; stroke-width: 1.4; }
+    .light { fill: #f7f7f7; stroke: #666; stroke-width: 1.2; }
+  </style>
+  
+</defs>
+
+<rect x="16" y="16" width="382" height="394" rx="12" class="panel"/>
+<rect x="422" y="16" width="382" height="394" rx="12" class="panel"/>
+<text x="207" y="48" class="title" text-anchor="middle">complexity = volume</text>
+<text x="613" y="48" class="title" text-anchor="middle">complexity = action</text>
+
+<!-- left Penrose / bridge -->
+<path d="M95,96 L207,355 L318,96 Z" fill="#f5f5f5" stroke="#333" stroke-width="1.6"/>
+<path d="M207,355 L207,96" class="dash"/>
+<path d="M96,96 C134,140 133,220 96,306" class="thin"/>
+<path d="M318,96 C280,140 281,220 318,306" class="thin"/>
+<path d="M96,306 C132,270 169,252 207,252 C245,252 281,270 318,306" class="gray"/>
+<path d="M100,273 C146,237 176,226 207,226 C238,226 268,237 314,273" class="blue"/>
+<circle cx="96" cy="190" r="4" fill="#333"/><circle cx="318" cy="190" r="4" fill="#333"/>
+<text x="75" y="191" class="small" text-anchor="end">L</text>
+<text x="339" y="191" class="small">R</text>
+<text x="207" y="222" class="small" text-anchor="middle">maximal slice</text>
+<text x="207" y="383" class="math" text-anchor="middle">CV is proportional to bridge volume</text>
+
+<!-- right WDW patch -->
+<path d="M502,82 L613,355 L724,82 Z" fill="#f5f5f5" stroke="#333" stroke-width="1.6"/>
+<path d="M506,105 C545,145 544,223 505,306" class="thin"/>
+<path d="M720,105 C681,145 682,223 721,306" class="thin"/>
+<polygon points="613,97 514,190 613,342 712,190" fill="#eaf1f7" stroke="#355c7d" stroke-width="2" opacity="0.95"/>
+<line x1="514" y1="190" x2="712" y2="190" class="dash"/>
+<circle cx="514" cy="190" r="4" fill="#333"/><circle cx="712" cy="190" r="4" fill="#333"/>
+<text x="489" y="191" class="small" text-anchor="end">tL</text>
+<text x="733" y="191" class="small">tR</text>
+<text x="613" y="180" class="small" text-anchor="middle">WDW patch</text>
+<text x="613" y="383" class="math" text-anchor="middle">CA is proportional to WDW action</text>
+
+</svg>

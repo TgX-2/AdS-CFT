@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="title desc">
+  <title id="title">Brown-Henneaux asymptotic symmetry in AdS3</title>
+  <desc id="desc">A black and gray diagram showing an AdS3 solid cylinder with boundary diffeomorphisms giving two Virasoro algebras and central charge c equals 3L over 2G3; a lower panel connects BTZ black hole entropy with the Cardy formula.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/>
+    </marker>
+    <style>
+      .line{fill:none;stroke:#555;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+      .thick{fill:none;stroke:#333;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .dash{stroke-dasharray:5 5}
+      .dot{stroke-dasharray:2 6}
+      .arrow{fill:none;stroke:#555;stroke-width:1.5;marker-end:url(#arrow)}
+      .box{fill:#f7f7f7;stroke:#555;stroke-width:1.2}
+      .txt{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#222;text-anchor:middle}
+      .small{font-size:16px}
+      .med{font-size:19px;font-weight:600}
+      .math{font-family:"Times New Roman",serif;font-style:italic;font-size:20px;fill:#222;text-anchor:middle}
+      .caption{font-size:15px;fill:#333;text-anchor:middle}
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="390" fill="white"/>
+
+  <text class="txt med" x="165" y="36">asymptotically AdS₃</text>
+  <path class="thick" d="M 65 84 C 65 52, 330 52, 330 84"/>
+  <path class="line dash" d="M 65 84 C 65 116, 330 116, 330 84"/>
+  <path class="thick" d="M 65 218 C 65 250, 330 250, 330 218"/>
+  <path class="line dash" d="M 65 218 C 65 186, 330 186, 330 218"/>
+  <path class="thick" d="M 65 84 L 65 218"/>
+  <path class="thick" d="M 330 84 L 330 218"/>
+  <path class="line" d="M 92 98 L 92 204"/>
+  <path class="line" d="M 303 98 L 303 204"/>
+  <path class="line dot" d="M 198 84 L 198 218"/>
+  <path class="line" d="M 56 82 L 56 220" stroke-width="2"/>
+  <path class="line" d="M 339 82 L 339 220" stroke-width="2"/>
+  <text class="txt small" x="198" y="144">bulk</text>
+  <text class="txt small" x="198" y="166">locally AdS₃</text>
+  <text class="txt small" x="198" y="287">boundary cylinder</text>
+  <text class="math" x="198" y="311">x<tspan baseline-shift="super" font-size="13">±</tspan> = t/L ± φ</text>
+
+  <path class="arrow" d="M 362 140 C 385 118, 410 105, 438 100"/>
+  <text class="txt small" x="398" y="75">large diffs</text>
+  <text class="txt small" x="398" y="95">preserve boundary</text>
+
+  <rect class="box" x="440" y="58" width="190" height="70" rx="10"/>
+  <text class="txt med" x="535" y="88">Brown–Henneaux</text>
+  <text class="txt small" x="535" y="112">falloffs</text>
+
+  <path class="arrow" d="M 535 128 L 535 160"/>
+  <rect class="box" x="440" y="160" width="190" height="78" rx="10"/>
+  <text class="math" x="535" y="194">ε<tspan baseline-shift="super" font-size="13">+</tspan>(x<tspan baseline-shift="super" font-size="13">+</tspan>)</text>
+  <text class="math" x="535" y="222">ε<tspan baseline-shift="super" font-size="13">−</tspan>(x<tspan baseline-shift="super" font-size="13">−</tspan>)</text>
+
+  <path class="arrow" d="M 630 182 C 665 150, 695 126, 735 110"/>
+  <path class="arrow" d="M 630 216 C 668 238, 697 252, 735 260"/>
+
+  <rect class="box" x="735" y="60" width="180" height="72" rx="10"/>
+  <text class="txt med" x="825" y="90">Virₗ</text>
+  <text class="math" x="825" y="116">[Lₘ,Lₙ]</text>
+
+  <rect class="box" x="735" y="230" width="180" height="72" rx="10"/>
+  <text class="txt med" x="825" y="260">Virᵣ</text>
+  <text class="math" x="825" y="286">[L̄ₘ,L̄ₙ]</text>
+
+  <path class="arrow" d="M 915 96 C 945 105, 965 123, 988 150"/>
+  <path class="arrow" d="M 915 266 C 945 248, 965 222, 988 190"/>
+
+  <rect class="box" x="988" y="138" width="84" height="74" rx="10"/>
+  <text class="txt small" x="1030" y="164">cₗ = cᵣ</text>
+  <text class="math" x="1030" y="194">c = 3L/2G₃</text>
+
+  <path class="arrow" d="M 206 320 C 280 356, 340 358, 405 336"/>
+  <rect class="box" x="405" y="292" width="238" height="64" rx="10"/>
+  <text class="txt med" x="524" y="319">BTZ black hole</text>
+  <text class="math" x="524" y="344">S<tspan baseline-shift="sub" font-size="13">BH</tspan> = 2πr<tspan baseline-shift="sub" font-size="13">+</tspan>/4G₃</text>
+
+  <path class="arrow" d="M 643 324 L 720 324"/>
+  <text class="txt small" x="681" y="309">same c</text>
+  <rect class="box" x="720" y="292" width="252" height="64" rx="10"/>
+  <text class="txt med" x="846" y="319">CFT₂ high-energy states</text>
+  <text class="txt small" x="846" y="344">Cardy formula</text>
+
+  <path class="arrow" d="M 1030 212 C 1030 268, 990 310, 972 316"/>
+
+  <text class="caption" x="655" y="378">The asymptotic symmetry central charge controls both boundary gravitons and BTZ entropy.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" role="img" aria-labelledby="title-switchback-effect">
+<title id="title-switchback-effect">switchback effect</title>
+<defs>
+<marker id="arrow-switchback-effect" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker>
+<marker id="arrow-blue-switchback-effect" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/></marker>
+<style>
+.label{font-family:Georgia,'Times New Roman',serif;font-size:18px;fill:#202020}
+.small{font-family:Georgia,'Times New Roman',serif;font-size:15px;fill:#303030}
+.tiny{font-family:Georgia,'Times New Roman',serif;font-size:13px;fill:#404040}
+.title{font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:600;fill:#111}
+.panel{fill:#fbfbfb;stroke:#333;stroke-width:1.6}
+.thin{fill:none;stroke:#333;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.thick{fill:none;stroke:#333;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.gray{fill:none;stroke:#777;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.dash{fill:none;stroke:#777;stroke-width:1.5;stroke-dasharray:6 5;stroke-linecap:round}
+.blue{fill:none;stroke:#355c7d;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.bluefill{fill:#eaf1f7;stroke:#355c7d;stroke-width:1.6}
+.grayfill{fill:#f1f1f1;stroke:#444;stroke-width:1.4}
+.light{fill:#f7f7f7;stroke:#666;stroke-width:1.2}
+</style></defs>
+<rect x="18" y="18" width="884" height="462" rx="12" class="panel"/>
+<text x="460" y="50" class="title" text-anchor="middle">the switchback effect</text>
+<rect x="70" y="92" width="160" height="62" rx="9" class="grayfill"/>
+<text x="150" y="129" class="label" text-anchor="middle">U(t_w)</text>
+<rect x="260" y="92" width="70" height="62" rx="9" class="bluefill"/>
+<text x="295" y="129" class="label" text-anchor="middle">W</text>
+<rect x="360" y="92" width="170" height="62" rx="9" class="grayfill"/>
+<text x="445" y="129" class="label" text-anchor="middle">U†(t_w)</text>
+<line x1="230" y1="123" x2="260" y2="123" class="thin" marker-end="url(#arrow-switchback-effect)"/>
+<line x1="330" y1="123" x2="360" y2="123" class="thin" marker-end="url(#arrow-switchback-effect)"/>
+<path d="M95,183 C200,225 395,225 505,183" class="dash"/>
+<text x="285" y="239" class="small" text-anchor="middle">forward/backward cancellation until scrambling</text>
+<path d="M95,305 L255,455 L415,305 Z" fill="#fafafa" stroke="#333" stroke-width="1.5"/>
+<path d="M108,317 C165,350 165,410 108,440" class="thin"/>
+<path d="M402,317 C345,350 345,410 402,440" class="thin"/>
+<path d="M135,325 L375,430" stroke="#355c7d" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#arrow-blue-switchback-effect)"/>
+<text x="330" y="344" class="small">shock wave</text>
+<text x="255" y="465" class="tiny" text-anchor="middle">bulk: delayed bridge growth</text>
+<line x1="610" y1="390" x2="845" y2="390" class="thick" marker-end="url(#arrow-switchback-effect)"/>
+<line x1="610" y1="390" x2="610" y2="110" class="thick" marker-end="url(#arrow-switchback-effect)"/>
+<text x="855" y="396" class="small">t_w</text>
+<text x="575" y="120" class="small" transform="rotate(-90 575 120)">Delta C</text>
+<polyline points="610,370 690,370 830,145" class="blue"/>
+<line x1="690" y1="390" x2="690" y2="110" class="dash"/>
+<text x="690" y="418" class="tiny" text-anchor="middle">t_*</text>
+<text x="770" y="136" class="small" text-anchor="middle">linear growth</text>
+<text x="770" y="156" class="small" text-anchor="middle">after scrambling</text>
+</svg>

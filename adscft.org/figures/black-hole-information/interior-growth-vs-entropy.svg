@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="466" viewBox="0 0 796 466" role="img" aria-labelledby="title-interior-growth-vs-entropy">
+<title id="title-interior-growth-vs-entropy">interior growth vs entropy</title>
+<defs>
+  <marker id="arrow-interior-growth-vs-entropy" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#333"/>
+  </marker>
+  <marker id="arrow-blue-interior-growth-vs-entropy" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/>
+  </marker>
+  <style>
+    .label { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; fill: #202020; }
+    .small { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; fill: #303030; }
+    .tiny { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; fill: #404040; }
+    .math { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #202020; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 600; fill: #111; }
+    .panel { fill: #fbfbfb; stroke: #333; stroke-width: 1.6; }
+    .thin { fill: none; stroke: #333; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .thick { fill: none; stroke: #333; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .gray { fill: none; stroke: #777; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #777; stroke-width: 1.5; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .blue { fill: none; stroke: #355c7d; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bluefill { fill: #eaf1f7; stroke: #355c7d; stroke-width: 1.6; }
+    .grayfill { fill: #f1f1f1; stroke: #444; stroke-width: 1.4; }
+    .light { fill: #f7f7f7; stroke: #666; stroke-width: 1.2; }
+  </style>
+  
+</defs>
+
+<rect x="18" y="18" width="760" height="430" rx="12" class="panel"/>
+<text x="390" y="48" class="title" text-anchor="middle">bridge growth is not entropy growth</text>
+<!-- left geometry -->
+<path d="M75,96 L240,380 L405,96 Z" fill="#fbfbfb" stroke="#333" stroke-width="1.5"/>
+<path d="M83,112 C142,150 142,275 83,360" class="thin"/>
+<path d="M397,112 C338,150 338,275 397,360" class="thin"/>
+<path d="M92,325 C150,282 196,260 240,260 C284,260 330,282 388,325" class="gray"/>
+<path d="M92,297 C158,241 200,225 240,225 C280,225 322,241 388,297" class="blue"/>
+<path d="M92,270 C165,212 203,196 240,196 C277,196 315,212 388,270" class="blue" opacity="0.55"/>
+<text x="240" y="189" class="small" text-anchor="middle">later slice</text>
+<text x="240" y="247" class="small" text-anchor="middle">earlier slice</text>
+<text x="240" y="400" class="small" text-anchor="middle">ER bridge volume grows</text>
+<!-- right graph -->
+<line x1="500" y1="355" x2="720" y2="355" class="thick" marker-end="url(#arrow-interior-growth-vs-entropy)"/>
+<line x1="500" y1="355" x2="500" y2="105" class="thick" marker-end="url(#arrow-interior-growth-vs-entropy)"/>
+<text x="727" y="360" class="small">t</text>
+<text x="472" y="111" class="small" transform="rotate(-90 472 111)">quantity</text>
+<path d="M500,250 L720,250" class="gray"/>
+<path d="M500,335 L720,128" class="blue"/>
+<text x="612" y="240" class="small">S_th fixed</text>
+<text x="640" y="130" class="small" fill="#355c7d">C grows</text>
+<text x="612" y="392" class="tiny" text-anchor="middle">TFD symmetric evolution</text>
+
+</svg>

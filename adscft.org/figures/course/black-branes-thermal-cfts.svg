@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Planar AdS black brane and thermal CFT</title>
+<desc id="desc">A schematic of a thermal CFT at the AdS boundary, the AdS radial direction, and a planar black-brane horizon encoding temperature and entropy density.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+  <style>
+    text{font-family:ui-serif, Georgia, 'Times New Roman', serif; fill:#111;}
+    .box{fill:#f7f7f7;stroke:#222;stroke-width:2;rx:14;}
+    .thin{stroke:#555;stroke-width:2;fill:none;}
+    .thick{stroke:#111;stroke-width:3;fill:none;}
+    .dash{stroke:#555;stroke-width:2.4;stroke-dasharray:8 7;fill:none;}
+    .small{font-size:19px;}.label{font-size:25px;}.tiny{font-size:16px;}
+  </style>
+</defs>
+<rect x="42" y="40" width="1116" height="540" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<rect x="275" y="110" width="615" height="395" fill="#fafafa" stroke="#777" stroke-width="2"/>
+<line x1="275" y1="110" x2="275" y2="505" class="thick"/>
+<line x1="890" y1="110" x2="890" y2="505" class="dash"/>
+<text x="275" y="83" text-anchor="middle" class="label">boundary</text>
+<text x="275" y="108" text-anchor="middle" class="small">z = 0</text>
+<text x="890" y="83" text-anchor="middle" class="label">horizon</text>
+<text x="890" y="108" text-anchor="middle" class="small">z = zₕ</text>
+<line x1="330" y1="145" x2="470" y2="145" class="thin" marker-end="url(#arrow)"/>
+<text x="402" y="132" text-anchor="middle" class="small">radial direction z</text>
+<rect x="68" y="160" width="180" height="76" class="box"/>
+<text x="158" y="190" text-anchor="middle" class="small">thermal state</text>
+<text x="158" y="216" text-anchor="middle" class="small">ρᵦ = e⁻ᵝᴴ/Z</text>
+<rect x="52" y="352" width="212" height="76" class="box"/>
+<text x="158" y="382" text-anchor="middle" class="small">homogeneous plasma</text>
+<text x="158" y="408" text-anchor="middle" class="small">ε, p, s</text>
+<line x1="248" y1="198" x2="275" y2="198" class="thin" marker-end="url(#arrow)"/>
+<line x1="264" y1="390" x2="275" y2="390" class="thin" marker-end="url(#arrow)"/>
+<text x="582" y="250" text-anchor="middle" class="label">planar AdS black brane</text>
+<text x="582" y="292" text-anchor="middle" class="small">ds² = L²/z² [ −f dt² + d x⃗² + dz²/f ]</text>
+<text x="582" y="328" text-anchor="middle" class="small">f(z) = 1 − (z/zₕ)ᵈ</text>
+<path d="M890 170 C910 178 870 190 890 202 C910 214 870 226 890 238 C910 250 870 262 890 274 C910 286 870 298 890 310 C910 322 870 334 890 346 C910 358 870 370 890 382 C910 394 870 406 890 418" stroke="#666" stroke-width="2" fill="none"/>
+<rect x="956" y="190" width="150" height="70" class="box"/>
+<text x="1031" y="232" text-anchor="middle" class="small">T = d/(4π zₕ)</text>
+<line x1="956" y1="225" x2="895" y2="225" class="thin" marker-end="url(#arrow)"/>
+<rect x="938" y="338" width="198" height="78" class="box"/>
+<text x="1037" y="371" text-anchor="middle" class="small">s = Lᵈ⁻¹</text>
+<text x="1037" y="397" text-anchor="middle" class="small">/(4Gᵈ⁺¹ zₕᵈ⁻¹)</text>
+<line x1="938" y1="377" x2="895" y2="377" class="thin" marker-end="url(#arrow)"/>
+<line x1="770" y1="535" x2="650" y2="535" class="thin" marker-end="url(#arrow)"/>
+<text x="710" y="560" text-anchor="middle" class="small">infall / dissipation</text>
+</svg>

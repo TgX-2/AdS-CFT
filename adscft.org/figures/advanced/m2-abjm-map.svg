@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">ABJM duality map</title>
+  <desc id="desc">A diagram relating M2-branes on C4/Zk, ABJM theory, M-theory on AdS4 times S7/Zk, type IIA on AdS4 times CP3, and the sphere free energy scaling.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#555"/>
+    </marker>
+    <style><![CDATA[
+      .frame { fill: #fafafa; stroke: #dddddd; stroke-width: 2; }
+      .box { fill: #f6f6f6; stroke: #444; stroke-width: 2.5; }
+      .softbox { fill: #fbfbfb; stroke: #666; stroke-width: 2; }
+      .arrow { stroke: #555; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .softarrow { stroke: #777; stroke-width: 2.3; fill: none; marker-end: url(#arrow); }
+      .title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 25px; font-weight: 650; fill: #111; }
+      .line { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 21px; fill: #111; }
+      .math { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 22px; fill: #111; }
+      .label { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; fill: #555; }
+      .small { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 18px; fill: #222; }
+      .smallmath { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 21px; fill: #111; }
+    ]]></style>
+  </defs>
+
+  <rect class="frame" x="50" y="35" width="1100" height="590" rx="18"/>
+
+  <rect class="box" x="415" y="70" width="370" height="92" rx="8"/>
+  <text x="600" y="108" text-anchor="middle" class="title">N M2-branes</text>
+  <text x="600" y="140" text-anchor="middle" class="line">on C4 / Zk</text>
+
+  <rect class="box" x="105" y="260" width="360" height="126" rx="8"/>
+  <text x="285" y="296" text-anchor="middle" class="title">ABJM theory</text>
+  <text x="285" y="329" text-anchor="middle" class="line">U(N)_k x U(N)_-k</text>
+  <text x="285" y="361" text-anchor="middle" class="line">N = 6 SCFT3</text>
+
+  <rect class="box" x="735" y="252" width="370" height="142" rx="8"/>
+  <text x="920" y="288" text-anchor="middle" class="title">Near-horizon geometry</text>
+  <text x="920" y="323" text-anchor="middle" class="line">M-theory on</text>
+  <text x="920" y="358" text-anchor="middle" class="line">AdS4 x S7 / Zk</text>
+
+  <rect class="box" x="735" y="438" width="370" height="112" rx="8"/>
+  <text x="920" y="473" text-anchor="middle" class="title">Small Hopf circle</text>
+  <text x="920" y="507" text-anchor="middle" class="line">type IIA on</text>
+  <text x="920" y="536" text-anchor="middle" class="line">AdS4 x CP3</text>
+
+  <rect class="softbox" x="105" y="448" width="360" height="92" rx="8"/>
+  <text x="285" y="482" text-anchor="middle" class="small">Protected sphere free energy</text>
+  <text x="285" y="517" text-anchor="middle" class="small">F_S3 ~ sqrt(k) N^(3/2)</text>
+
+  <path class="arrow" d="M 486 162 C 410 195, 343 215, 305 258"/>
+  <text x="356" y="205" text-anchor="middle" class="label">worldvolume</text>
+  <text x="356" y="225" text-anchor="middle" class="label">decoupling</text>
+
+  <path class="arrow" d="M 714 162 C 795 195, 860 213, 899 250"/>
+  <text x="814" y="205" text-anchor="middle" class="label">supergravity</text>
+  <text x="814" y="225" text-anchor="middle" class="label">throat</text>
+
+  <path class="arrow" d="M 920 394 L 920 433"/>
+  <text x="958" y="423" class="label">S7/Zk Hopf fiber</text>
+
+  <path class="softarrow" d="M 285 386 L 285 443"/>
+  <text x="214" y="417" text-anchor="middle" class="label">lambda = N/k</text>
+  <text x="214" y="437" text-anchor="middle" class="label">planar limit</text>
+
+  <path class="softarrow" d="M 735 502 C 620 530, 535 530, 470 512"/>
+  <text x="606" y="542" text-anchor="middle" class="label">L^2/alpha' ~ sqrt(lambda)</text>
+
+  <line x1="110" y1="555" x2="1105" y2="555" stroke="#dddddd" stroke-width="1.4"/>
+  <text x="600" y="578" text-anchor="middle" class="label">fixed k: eleven-dimensional M-theory     ·     k &lt;&lt; N &lt;&lt; k^5: classical type IIA</text>
+</svg>

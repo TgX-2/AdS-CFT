@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="514" viewBox="0 0 896 514" role="img" aria-labelledby="title-complexity-proposals-dictionary">
+<title id="title-complexity-proposals-dictionary">complexity proposals dictionary</title>
+<defs>
+  <marker id="arrow-complexity-proposals-dictionary" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#333"/>
+  </marker>
+  <marker id="arrow-blue-complexity-proposals-dictionary" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#355c7d"/>
+  </marker>
+  <style>
+    .label { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; fill: #202020; }
+    .small { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; fill: #303030; }
+    .tiny { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; fill: #404040; }
+    .math { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #202020; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 600; fill: #111; }
+    .panel { fill: #fbfbfb; stroke: #333; stroke-width: 1.6; }
+    .thin { fill: none; stroke: #333; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .thick { fill: none; stroke: #333; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .gray { fill: none; stroke: #777; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #777; stroke-width: 1.5; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .blue { fill: none; stroke: #355c7d; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bluefill { fill: #eaf1f7; stroke: #355c7d; stroke-width: 1.6; }
+    .grayfill { fill: #f1f1f1; stroke: #444; stroke-width: 1.4; }
+    .light { fill: #f7f7f7; stroke: #666; stroke-width: 1.2; }
+  </style>
+  
+</defs>
+
+<rect x="18" y="18" width="860" height="478" rx="12" class="panel"/>
+<text x="440" y="48" class="title" text-anchor="middle">holographic complexity is a family of prescriptions</text>
+<!-- boundary side -->
+<rect x="55" y="95" width="265" height="250" rx="12" class="grayfill"/>
+<text x="187" y="128" class="label" text-anchor="middle">boundary circuit data</text>
+<text x="90" y="168" class="small">reference state |psi_0></text>
+<text x="90" y="203" class="small">gate set and locality</text>
+<text x="90" y="238" class="small">tolerance ε</text>
+<text x="90" y="273" class="small">cost function</text>
+<text x="90" y="308" class="small">UV regulator</text>
+<!-- arrows -->
+<path d="M335,185 C385,165 414,165 460,185" class="thin" marker-end="url(#arrow-complexity-proposals-dictionary)"/>
+<path d="M335,235 C385,235 414,235 460,235" class="thin" marker-end="url(#arrow-complexity-proposals-dictionary)"/>
+<path d="M335,285 C385,305 414,305 460,285" class="thin" marker-end="url(#arrow-complexity-proposals-dictionary)"/>
+<text x="395" y="151" class="tiny" text-anchor="middle">not yet unique</text>
+<!-- bulk side -->
+<rect x="475" y="90" width="295" height="70" rx="12" class="bluefill"/>
+<text x="622" y="118" class="label" text-anchor="middle">CV</text>
+<text x="622" y="143" class="small" text-anchor="middle">maximal spatial volume</text>
+<rect x="475" y="190" width="295" height="70" rx="12" class="bluefill"/>
+<text x="622" y="218" class="label" text-anchor="middle">CA</text>
+<text x="622" y="243" class="small" text-anchor="middle">action of the WDW patch</text>
+<rect x="475" y="290" width="295" height="70" rx="12" class="bluefill"/>
+<text x="622" y="318" class="label" text-anchor="middle">CV 2.0</text>
+<text x="622" y="343" class="small" text-anchor="middle">spacetime volume variant</text>
+<rect x="158" y="385" width="600" height="48" rx="9" class="light"/>
+<text x="458" y="414" class="small" text-anchor="middle">robust probes: time dependence, shock response, relative complexity, scaling with S</text>
+
+</svg>
