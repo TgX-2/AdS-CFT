@@ -1,2 +1,12 @@
 # AdS-CFT
-file này do chính tay tôi viết
+
+
+
+Anti-de Sitter / Conformal Field Theory 
+
+
+
+Bản gốc ở đây: \[web](https://adscft.org/)
+
+
+
