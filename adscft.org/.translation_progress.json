@@ -38,5 +38,21 @@
   "advanced\\correlators-witten-diagrams-and-renormalization\\witten-diagrams-and-large-n-perturbation-theory\\index.html": "995e6695069fcc27be00172095d6a79ba211de47a3fca175b133882e14f49d0a",
   "advanced\\entanglement-geometry-and-bulk-reconstruction\\entanglement-entropy-in-qft\\index.html": "6413eb9b5afc4f86648a4371ca7757aa5b9ba4f7dc1fff3dd099f2102daa531e",
   "advanced\\entanglement-geometry-and-bulk-reconstruction\\entanglement-first-law-and-einstein-equations\\index.html": "7c15ee3b45db0bab18712c566744b1c111389def00a4e17f1627032c78068292",
-  "advanced\\entanglement-geometry-and-bulk-reconstruction\\ryu-takayanagi-and-hrt\\index.html": "6b9d152709b9500bcea349f551850da998406275d7aa8210f906790ef6eb0c3d"
+  "advanced\\entanglement-geometry-and-bulk-reconstruction\\ryu-takayanagi-and-hrt\\index.html": "6b9d152709b9500bcea349f551850da998406275d7aa8210f906790ef6eb0c3d",
+  "advanced\\entanglement-geometry-and-bulk-reconstruction\\entanglement-wedge-and-subregion-duality\\index.html": "fdbf5b532cb43d95417b5d0ff0b6500c3d83d1f3d0cfbb95077aedee8de6bd78",
+  "advanced\\entanglement-geometry-and-bulk-reconstruction\\quantum-corrections-jlms-and-replica-methods\\index.html": "727978248d4509c7dff85c8ec212c70d9fc887d092c317b3ca7804bb2536045d",
+  "advanced\\entanglement-geometry-and-bulk-reconstruction\\quantum-error-correction-and-bulk-locality\\index.html": "40f168b398dde0d8ddb29455c431a6ccbb83f3356c8a936369fa654ef241d5c7",
+  "advanced\\finite-density-and-holographic-quantum-matter\\ads2-throats-and-local-criticality\\index.html": "8f2a08424c976b15a0cbac86e2b25e9eb23549e867a256199acd6c51a450e487",
+  "advanced\\finite-density-and-holographic-quantum-matter\\charged-black-holes-and-chemical-potential\\index.html": "40e968e8c6e1f8fd93c58d2b1db8cb2b11b5d9cdce6883da4029983be01c4e97",
+  "advanced\\finite-density-and-holographic-quantum-matter\\holographic-fermions-and-fermi-surfaces\\index.html": "aa7cd08a8bb0eb98a2f25b87346440effe6a7cb2ade2a3b533b306097dbec73b",
+  "advanced\\finite-density-and-holographic-quantum-matter\\holographic-superconductors\\index.html": "dc8224a3d1e396b906b89bdb58350e287b910f527d3c8fabc7f08be7afdb9a5d",
+  "advanced\\finite-density-and-holographic-quantum-matter\\momentum-relaxation-and-strange-metal-transport\\index.html": "fceb2a700e081e06cf55da0fc86f5f5065f7f8d2d682bbed3d6118797cf55a1a",
+  "advanced\\finite-temperature-and-black-holes\\ads-schwarzschild-and-black-branes\\index.html": "441480c9998497e9fd5f7e7a03519b0541da677c898d3a30b1dcd3534ce4cce7",
+  "advanced\\finite-temperature-and-black-holes\\hawking-page-and-confinement\\index.html": "6e4f32a2e672aeb675c19be2af12356eae437996c9c900ca25aa0af8e91def5c",
+  "advanced\\finite-temperature-and-black-holes\\retarded-green-functions-and-quasinormal-modes\\index.html": "bcfb7b58cedf887694c696d8770801a22b7a022df048cbe648095435360dfd2c",
+  "advanced\\finite-temperature-and-black-holes\\thermal-field-theory-and-euclidean-time\\index.html": "ba9fa9855cb742494dc763f07bb59e3cdae15a560794690bc604b23775500be1",
+  "advanced\\finite-temperature-and-black-holes\\thermodynamics-of-n4-plasma\\index.html": "1b7ee428a8567b651e95f365cff08f055a0893f5c274c18922d65131998497d2",
+  "advanced\\orientation\\holography-before-ads-cft\\index.html": "4adccb578feec35e0a257c6fd8d4f734f9125c4ffaa5bd027f6d7f3111658438",
+  "advanced\\orientation\\map-of-the-course\\index.html": "dbfa8b46941e1f90221a9bd8d6f7d0a2c3f71b26088ea96832a77f11ac48582a",
+  "advanced\\orientation\\the-four-languages\\index.html": "7b64622180486bdf710b9e1b4e0064b1af8595b18483bcf235cd1f8db084241c"
 }
