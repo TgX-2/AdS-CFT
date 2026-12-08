@@ -123,5 +123,16 @@
   "cft\\appendices\\supersymmetry-cheatsheet\\index.html": "0f2ae957c536cf03c16aa1a005d0aff8e4b1a0b1a045580857674cbd08adf514",
   "cft\\conformal-geometry\\conformal-algebra\\index.html": "3e0ef4159563a6e26b878c6f8e6f25df2a8e9082693c30e5a191d73abe5b1110",
   "cft\\conformal-geometry\\conformal-compactification\\index.html": "0620a372184aabbcf93a1197d5370e0a83b783059f5702019bffbda7d219f4ca",
-  "cft\\conformal-geometry\\conformal-transformations\\index.html": "5e5ad48b9ec7032661b32e34063025f52ee958ac5a4d7991824ae3a724cbd1c0"
+  "cft\\conformal-geometry\\conformal-transformations\\index.html": "5e5ad48b9ec7032661b32e34063025f52ee958ac5a4d7991824ae3a724cbd1c0",
+  "cft\\conformal-geometry\\embedding-space\\index.html": "7fa3fd28ee0165ab3fbd659ceed0462fe17b433f100adb58ff4be8ad20870f18",
+  "cft\\correlation-functions\\four-point-functions-cross-ratios\\index.html": "6795d6a63c2902b11d835b8a12830a3343b4c61365f36e7cc0b279c4d55fd84c",
+  "cft\\correlation-functions\\lorentzian-correlators\\index.html": "f06fa044a1e1cdd6306fec47149996ed3c30b750265e8528d629280e623775e9",
+  "cft\\correlation-functions\\scalar-two-three-point-functions\\index.html": "7485518d6d7678f83f04249d4f3232fca4b89cc64e9f4331876b7ed05489cebc",
+  "cft\\correlation-functions\\spinning-correlators\\index.html": "d2870c240fe2a755307cb750d355b139ecdb8e2a41bb4a3211214b2fd2cff423",
+  "cft\\curved-thermal-entanglement\\cylinder-and-finite-size\\index.html": "21ae9320e6fb20e7bf23e9c0c6d3299c46409bb2a8acf7143b527a85f636c5c5",
+  "cft\\curved-thermal-entanglement\\entanglement-and-modular-hamiltonian\\index.html": "df8573112484ab30966bfafc38e224a9a6e2fcc33cae3df00dfcdf7eed51f7aa",
+  "cft\\curved-thermal-entanglement\\thermal-cft\\index.html": "e6b8e373b6d2a0bcdf29e381e16448a7ce906b57b9e129aecb64e40e91fb847f",
+  "cft\\curved-thermal-entanglement\\weyl-anomaly\\index.html": "795141905e92730b87e08601a30076c26fc300e1744102531dfbfb683656fb2a",
+  "cft\\essential-2d-cft\\complex-coordinates\\index.html": "b3604ff9d7cae2616f7f7cefb14b127d26272c63e3947745c68d37daa45a34ec",
+  "cft\\essential-2d-cft\\free-fields\\index.html": "0c2669e6d8dc2be48b4cc69f5fabc7f971ab6e4c0d18b7ca0d8dcd17700236c4"
 }
