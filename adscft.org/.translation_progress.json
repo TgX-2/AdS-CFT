@@ -115,5 +115,13 @@
   "cdn-cgi\\l\\email-protection.html": "fafbd59c7cbf36f06153e54d2a57b57ad4591c5bf2c1e4fb04659c2babef9378",
   "cft\\index.html": "f510493721920084489ea905b06b26945293561cfa26af1713429154e74fb466",
   "cft\\appendices\\embedding-space-formulas\\index.html": "6bb146f1e90d304312f55617ddc87f237981ff0a1e2072e04b31e55c9e2cfe66",
-  "cft\\appendices\\glossary\\index.html": "37da79d24f797c30568ed38535bab98bee75d874ed4164140acacfd72b268d72"
+  "cft\\appendices\\glossary\\index.html": "37da79d24f797c30568ed38535bab98bee75d874ed4164140acacfd72b268d72",
+  "cft\\appendices\\bibliography-and-reading-paths\\index.html": "a3b5b7d138d74afe94bcc8fc89b15463fd332a041159f54872caacf74f794186",
+  "cft\\appendices\\lie-algebras-for-cft\\index.html": "8e2bc0d1b774ae64f07d66bf56fe289b158d65b9589b43a06a30bad1c6e3b1af",
+  "cft\\appendices\\notation\\index.html": "54a8cdba5b00bca1760606cb126320cdd909a156bf2cb2d101923ff6c3a15146",
+  "cft\\appendices\\problem-sets-and-projects\\index.html": "bfe4695b673be74e4e5b4a1f7b0660c106ee06209b393cf3d2146f940b7c11b5",
+  "cft\\appendices\\supersymmetry-cheatsheet\\index.html": "0f2ae957c536cf03c16aa1a005d0aff8e4b1a0b1a045580857674cbd08adf514",
+  "cft\\conformal-geometry\\conformal-algebra\\index.html": "3e0ef4159563a6e26b878c6f8e6f25df2a8e9082693c30e5a191d73abe5b1110",
+  "cft\\conformal-geometry\\conformal-compactification\\index.html": "0620a372184aabbcf93a1197d5370e0a83b783059f5702019bffbda7d219f4ca",
+  "cft\\conformal-geometry\\conformal-transformations\\index.html": "5e5ad48b9ec7032661b32e34063025f52ee958ac5a4d7991824ae3a724cbd1c0"
 }
