@@ -566,5 +566,17 @@
   "translations\\uk.json.html": "4b08d0f0ecb5ea54eb4a95de3497479f83e93e55514b020376798b66fad8a168",
   "translations\\vi.json.html": "4b08d0f0ecb5ea54eb4a95de3497479f83e93e55514b020376798b66fad8a168",
   "translations\\zh-cn.json.html": "4b08d0f0ecb5ea54eb4a95de3497479f83e93e55514b020376798b66fad8a168",
-  "translations\\zh-tw.json.html": "4b08d0f0ecb5ea54eb4a95de3497479f83e93e55514b020376798b66fad8a168"
+  "translations\\zh-tw.json.html": "4b08d0f0ecb5ea54eb4a95de3497479f83e93e55514b020376798b66fad8a168",
+  "cft\\large-n-cft\\large-n-ope\\index.html": "023096222dbb853edf5007bd320b188067e10a4d5243544fa8345b1e831375e1",
+  "cft\\n4-sym-ads-cft-bridge\\n4-sym-fields-and-symmetries\\index.html": "3a3ee356828e659ba69b02a82bf7ac950fc224db83afb65a33844e3adac5f5ae",
+  "cft\\ope-blocks-bootstrap\\conformal-blocks\\index.html": "b2b6d673fbef266ce054b08547c7d3654e207517605b2a5bc250d52bc3ae1758",
+  "course\\applications-beyond\\what-counts-as-a-holographic-cft\\index.html": "148f356e06a086fe8b0697105998218c3d0bcc1aeb061259ca94120b62a53ac5",
+  "course\\bulk-quantum-gravity\\black-hole-information-in-ads-cft\\index.html": "a0c00b51a18b7bb18e671a5a73bf49909ca2f54c9eac17b7fc39cac6b32d9451",
+  "course\\bulk-quantum-gravity\\bulk-effective-field-theory\\index.html": "66a8390c70374f42703833f9020df88ab6fbb023a02140cb9c8faa2b38531166",
+  "course\\bulk-quantum-gravity\\bulk-reconstruction\\index.html": "631e549585e0b3102202b6cf457faecb0b36a8be65744d82f587effc205d5add",
+  "course\\bulk-quantum-gravity\\large-n-factorization-and-fock-space\\index.html": "73beb406585b893e1a2d137e9389c6d23df1888b694ed7a1a2fbeadbca5dd17f",
+  "course\\bulk-quantum-gravity\\open-problems-and-research-map\\index.html": "27573d19f46eb7b56611e8cec2e0a92cfd5bbd54c7cf19de8dac78a99e39558f",
+  "course\\bulk-quantum-gravity\\quantum-error-correction\\index.html": "e0f67449aa2df84c93ef70913b30b4b8e1f8f4656f5658f2a940767b8b0b46b0",
+  "course\\bulk-quantum-gravity\\stringy-and-quantum-corrections\\index.html": "4d24fbd6e83194f0cc201baa8eb049db90ae59a2251d0285574fc1fd8be37512",
+  "course\\cft-large-n\\conformal-symmetry-minimum\\index.html": "e13fa22af89881ff692ecbdea53d7112a3529b9325d0cd9a9b1a368a62ffe3b7"
 }
