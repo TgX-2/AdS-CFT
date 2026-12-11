@@ -599,5 +599,22 @@
   "course\\dictionary\\scalar-two-point-functions\\index.html": "611d3505d0facdba86a19f3809e39d2e5211cffbaadaf44d47344ca10b1d9f82",
   "course\\dictionary\\spin-symmetry-and-conserved-currents\\index.html": "c2eb05a142cbd5d3966974c468032065c7419c979abe3bfd695c2074e8bfd070",
   "course\\dictionary\\statement-of-the-correspondence\\index.html": "f45063f17ac16144ab5dcaa1a42cb0647d774a14b5913e4035b3f3783d6ef8a7",
-  "course\\dictionary\\stress-tensor-and-the-metric\\index.html": "987e2624aea8c638a6a32c396b1adc4fc188f05db1b7a2d02bd8515c487e1b49"
+  "course\\dictionary\\stress-tensor-and-the-metric\\index.html": "987e2624aea8c638a6a32c396b1adc4fc188f05db1b7a2d02bd8515c487e1b49",
+  "course\\entanglement-geometry\\covariant-hrt-formula\\index.html": "a05f1bed1453db42dcc2c1c44a7f14e952502192ce46324c09b669855748facf",
+  "course\\entanglement-geometry\\entanglement-entropy-in-qft\\index.html": "f68f224278f43310fae6a0d27ea2cd4f9710c46771f2b134ff0a6d17a7011e37",
+  "course\\entanglement-geometry\\entanglement-wedges\\index.html": "e9eef44e8d53ec5a374cc6d06de7583613e60c3141c21d482fd7de3e490a6aee",
+  "course\\entanglement-geometry\\islands-and-information\\index.html": "0d45a2e4cd4f48384bbe70d435c766e38b0a88b3b7084dc9c5ed240a0ddca164",
+  "course\\entanglement-geometry\\quantum-extremal-surfaces\\index.html": "c9d23cef0ed7ff5c6554a22deb7ac4aabd296a57f8e0d2dcdc8fa2ce9ac17745",
+  "course\\entanglement-geometry\\relative-entropy-and-linearized-gravity\\index.html": "92cc3a31a929ee0c4fb86c006c974b2f890c5a347340cec85598ea2948e8d73b",
+  "course\\entanglement-geometry\\ryu-takayanagi-formula\\index.html": "8f548c28a4d298df7bc804909fe50e0723656347d5c60e9ce9b7c38253939c5c",
+  "course\\holographic-renormalization\\counterterms-and-renormalized-action\\index.html": "613c459d118691124c44e33c9c2df19f8830b957a1d0e6360e0695ca7d3e436a",
+  "course\\holographic-renormalization\\near-boundary-expansion\\index.html": "0baa0204bf91816bdeb8903f2f8ab7d295f4646fcc6156a229a6abb1bd86bbdf",
+  "course\\holographic-renormalization\\one-point-functions-from-variation\\index.html": "d8e61c7b9cd8f7881c925992e629332676459a937891d1218b61aabed77f50d2",
+  "course\\holographic-renormalization\\practical-recipe\\index.html": "2b074723f8016c7ac277a746c4fa92f81a36c4fc4052dba2c6460f1238d1f770",
+  "course\\holographic-renormalization\\radial-hamiltonian-viewpoint\\index.html": "da6961b136b1fe2a3929c436f38f79adf2395838fba5dfa91d64c8e3cfc54206",
+  "course\\holographic-renormalization\\ward-identities-and-anomalies\\index.html": "55c10d3e3a6a201bc85782030c7cfe88aa4b44b9ab9ca4b4b7a1ee6ec1210f51",
+  "course\\holographic-renormalization\\why-renormalization-is-needed\\index.html": "01364ad38b754954203b8dac7e2b5d99fe94725c431b4175771d2ab996e9154e",
+  "course\\orientation\\conventions-and-units\\index.html": "83377433cd642bd0bd6d16447e89732dafa74619815809e6aa7de018ff351b33",
+  "course\\orientation\\regimes-of-validity\\index.html": "e6308dad01d80e3c9ebde182a543d6a39b1c0bc4a5888cb7695ad825ab9f3b87",
+  "course\\orientation\\roadmap\\index.html": "80d928dd6cf27e47bd094c5e2f062851c4b917e9ad5a71e50af9c6ec7b1a420d"
 }
